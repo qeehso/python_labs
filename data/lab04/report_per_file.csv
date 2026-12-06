@@ -1,4 +1,3 @@
 file,word,count
-a.txt,мир,1
-a.txt,привет,1
-b.txt,привет,2
+input.txt,привет,2
+input.txt,мир,1

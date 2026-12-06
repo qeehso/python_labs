@@ -67,6 +67,5 @@ def main():
     for word, count in top_5:
         print(f"{word:<{width}} | {count}")
 
-
 if __name__ == "__main__":
     main()

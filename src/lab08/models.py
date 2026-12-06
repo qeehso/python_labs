@@ -114,9 +114,18 @@ def format_student(rec: dict) -> str:
 
     age = student_age(rec)
 
+    if 11 <= age % 100 <= 14:
+        age_word = "лет"
+    elif age % 10 == 1:
+        age_word = "год"
+    elif 2 <= age % 10 <= 4:
+        age_word = "года"
+    else:
+        age_word = "лет"
+
     return (
         f"{short_fio} ({rec['group']}), "
-        f"{age} лет, GPA {rec['gpa']:.2f}"
+        f"{age} {age_word}, GPA {rec['gpa']:.2f}"
     )
 
 
