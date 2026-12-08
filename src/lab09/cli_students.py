@@ -14,6 +14,11 @@ from src.lab09.group import (
 )
 
 def main():
+    """Обрабатывает аргументы командной строки и выполняет
+    выбранную CRUD-операцию или вывод статистики.
+    Возвращает 0 при успешном выполнении и 1 при ошибке валидации.
+    Сообщения об ошибках направляются в stderr.
+    """
     parser = argparse.ArgumentParser(description="Управление базой данных студентов")
     parser.add_argument("--db", default="data/lab09/students.csv", help="Путь к CSV-файлу")
     subparsers = parser.add_subparsers(dest="command", required=True)
